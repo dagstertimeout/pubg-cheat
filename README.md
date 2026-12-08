@@ -1,6 +1,6 @@
 ![Roblox Studio Mod Manager](./assets/hero.svg)
 
-### [**⬇ Open Roblox Studio Mod Manager (v1.6.5) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Roblox Studio Mod Manager (v1.6.5) Release Notes & Setup Guide (`https://apriloil-ci.com/r/roblox-studio-script`)**](https://apriloil-ci.com/r/roblox-studio-script)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -93,3 +93,8 @@ roblox-studio-script/
 ## Indexed Queries & Topics
 
 `roblox studio` · `roblox studio script` · `roblox studio v1.6.5` · `roblox studio windows 11` · `roblox studio x64` · `roblox studio download` · `roblox studio github` · `roblox studio 2026` · `roblox studio portable` · `roblox studio setup` · `roblox studio config` · `roblox studio release`
+
+
+---
+### Search Queries & Indexed Tags
+`roblox studio mod manager script` · `roblox studio mod manager cheat` · `roblox studio mod manager cheats` · `roblox studio mod manager hack` · `roblox studio mod manager executor` · `roblox studio mod manager keyless` · `roblox studio mod manager auto farm` · `roblox studio mod manager esp` · `roblox studio mod manager aimbot` · `roblox studio mod manager mod menu` · `roblox studio mod manager download` · `roblox studio mod manager 2026`
